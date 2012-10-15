@@ -1,4 +1,4 @@
-$options = array();
+`$options = array();
 $options[] = array(
     'key' => 'sample_option',
     'label' => 'Sample option label',
@@ -12,4 +12,4 @@ $options[] = array(
 $options_labels = array(
     'page_title' => 'Page Title'
 );
-add_option_page('type', $options, $options_labels);
+add_option_page('type', $options, $options_labels);`
