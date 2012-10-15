@@ -1,3 +1,5 @@
+Acessed within controller via `$this->db->(method)`
+
 ## Regular Query
 
 <pre>$this->db->query( $query );</pre>
