@@ -2,7 +2,7 @@ Acessed within controller via `$this->db->(method)` or everywhere via `atom()->d
 
 ### Available methods
 
-* `$this->db->query($sql_query)`
+* [»](#query) `$this->db->query($sql_query)`
 * `$this->db->table($table)`
 * `$this->db->single(array( 'id' => 5, 'type' => 'black'), $table)`
 * `$this->db->insert($table, $data)` // associative array ($table_field => $value)
