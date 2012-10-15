@@ -1,4 +1,4 @@
-# Adding an options page
+## Adding an options page
 
 ***
 
