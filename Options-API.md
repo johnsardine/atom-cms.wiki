@@ -1,5 +1,7 @@
 # Adding an options page
 
+***
+
     $options = array();
     $options[] = array(
         'key' => 'sample_option',
