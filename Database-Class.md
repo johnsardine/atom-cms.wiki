@@ -1,4 +1,4 @@
-Acessed within controller via `$this->db->(method)`
+Acessed within controller via `$this->db->(method)` or everywhere via `atom()->db->(method)`
 
 ## Regular Query
 
