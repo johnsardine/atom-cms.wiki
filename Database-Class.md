@@ -9,8 +9,7 @@ Acessed within controller via `$this->db->(method)` or everywhere via `atom()->d
 * `$this->db->replace($table, $data)` // associative array ($table_field => $value)
 * `$this->db->delete($table, $value, $field = 'id')`
 
-atom-cms
-========
+## Regular Query
 
 <pre>$this->db->query( $query );</pre>
 
