@@ -5,7 +5,7 @@
         'type' => 'text',
         'after' => 'Some text after this field. Can be html',
         'callback' => function($type, $key, $value) {
-        	// Callback function, if you use <code>get_option();</code> here, the value returned will be the previous value so you can use it within this callback function, the $value is the value that will be updated after this function is ran 
+        	// Callback function, if you use `get_option();` here, the value returned will be the previous value so you can use it within this callback function, the $value is the value that will be updated after this function is ran 
         }
     );
 
