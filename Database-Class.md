@@ -1,5 +1,14 @@
 Acessed within controller via `$this->db->(method)` or everywhere via `atom()->db->(method)`
 
+### Available methods
+
+* `$this->db->query($sql_query)`
+* `$this->db->table($table)`
+* `$this->db->single(array( 'id' => 5, 'type' => 'black'), $table)`
+* `$this->db->insert($table, $data)` // associative array ($table_field => $value)
+* `$this->db->replace($table, $data)` // associative array ($table_field => $value)
+* `$this->db->delete($table, $value, $field = 'id')`
+
 ## Regular Query
 
 <pre>$this->db->query( $query );</pre>
