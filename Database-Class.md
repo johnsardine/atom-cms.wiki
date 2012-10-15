@@ -3,7 +3,7 @@ Acessed within controller via `$this->db->(method)` or everywhere via `atom()->d
 ### Available methods
 
 * [»](#query) `$this->db->query($sql_query)`
-* `$this->db->table($table)`
+* [»](#single) `$this->db->table($table)`
 * `$this->db->single(array( 'id' => 5, 'type' => 'black'), $table)`
 * `$this->db->insert($table, $data)` // associative array ($table_field => $value)
 * `$this->db->replace($table, $data)` // associative array ($table_field => $value)
@@ -28,6 +28,7 @@ $data['query'] = $this->db->query('SELECT * FROM `table`');</pre>
 &lt;?php } ?&gt;
 </pre>
 
+<span id="single"></span>
 ## Query single object
 
 <pre>$this->db->single( $condition (array), $table (unprefixed) );</pre>
