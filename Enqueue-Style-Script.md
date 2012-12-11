@@ -1,4 +1,4 @@
-# Enqueue Style
+## Enqueue Style
 
 **Code**
 
@@ -8,7 +8,7 @@
 
 	enqueue_style('style', base_url('static/style.css'), '0.1');
 	
-# Enqueue Script
+## Enqueue Script
 
 **Code**
 
