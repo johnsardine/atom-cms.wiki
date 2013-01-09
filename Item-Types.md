@@ -5,7 +5,7 @@
 		'label_plural'  => __('Articles'),
 		'supports'   => array('editor', 'meta', 'slug', 'hierarchy', 'options', 'template', 'ordering')
 	);
-	add_item_type('infrastructure', $item_options);
+	add_item_type('page', $item_options);
 
 ## Item type with item manager
 
@@ -17,7 +17,14 @@
 			'item_type' => 'attachment'
 		)
 	);
+	add_item_type('gallery', $item_options);
 
 ## Add Support For
 
-'editor', 'meta', 'slug', 'hierarchy', 'options', 'template', 'ordering'
+* `editor`
+* `meta`
+* `slug`
+* `hierarchy`
+* `options`
+* `template`
+* `ordering`
