@@ -2,9 +2,9 @@
 	
 	atom()->load->helper('pagination', true);
 	
-	$config['total_rows'] = $list_items_total->num_rows();
-	$config['per_page'] = $per_page;
-	$config['page'] = $page;
+	$pagination_config['total_rows'] = $list_items_total->num_rows();
+	$pagination_config['per_page'] = $per_page;
+	$pagination_config['page'] = $page;
 	
 	$pagination = new Pagination();
 	$pagination->initialize($config);
