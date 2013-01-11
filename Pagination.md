@@ -8,3 +8,13 @@
 	$pagination->initialize($pagination_config);
 	
 	echo $pagination->create_links();
+
+## Css for default code
+
+	.pagination {}
+	.pp-num {}
+	.pp-prev {}
+	.pp-next {}
+	.pp-first {}
+	.pp-last {}
+	.pp-current {}
