@@ -28,3 +28,7 @@
 * `options`
 * `template`
 * `ordering`
+
+## Check item support
+
+	item_supports($feature, $item_type)
