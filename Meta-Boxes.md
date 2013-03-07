@@ -18,3 +18,25 @@
 	    	//field
 	    )
 	);
+
+	$this->meta_boxes[] = array(
+	    'title'  => __('For contact and home'),
+	    'for'  => array('page'),
+	    'priority' => 1,
+	    'show_in' => array(
+	    	'template' => array('template-contact', 'template-home'),
+	    ),
+	    'fields' => array(
+
+	    	//field
+	    	array(
+	    		'key'  => 'home_only',
+	    		'label'  => 'My First Field',
+	    		'type'  => 'text',
+	    		'default' => '',
+	    		'desc'  => 'Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.'
+	    	),
+	    	//field
+
+	    )
+	);
