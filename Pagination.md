@@ -12,22 +12,22 @@
 ## Css for default code
 
 	.pagination {
-		padding: 0;
+	    padding: 0;
 	}
 	.pagination li {
-		display: inline;
-		list-style: none;
-		margin-right: 5px;
+	    display: inline;
+	    list-style: none;
+	    margin-right: 5px;
 	}
 	.pagination a {
-		display: inline-block;
-		padding: 0 1em;
-		border: 1px solid;
+	    display: inline-block;
+	    padding: 0 .5em;
+	    border: 1px solid;
 	}
 	.pagination a:hover {
-		border-color: #aaa;
-		background: #ccc;
-		text-decoration: none;
+	    border-color: #aaa;
+	    background: #ccc;
+	    text-decoration: none;
 	}
 	.pp-num {}
 	.pp-prev {}
@@ -36,7 +36,7 @@
 	.pp-last {}
 	.pp-current {}
 	.pp-current a {
-		color: #fff;
-		border-color: #242424;
-		background: #242424;
+	    color: #fff;
+	    border-color: #242424;
+	    background: #666;
 	}
