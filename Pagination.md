@@ -11,10 +11,32 @@
 
 ## Css for default code
 
-	.pagination {}
+	.pagination {
+		padding: 0;
+	}
+	.pagination li {
+		display: inline;
+		list-style: none;
+		margin-right: 5px;
+	}
+	.pagination a {
+		display: inline-block;
+		padding: 0 1em;
+		border: 1px solid;
+	}
+	.pagination a:hover {
+		border-color: #aaa;
+		background: #ccc;
+		text-decoration: none;
+	}
 	.pp-num {}
 	.pp-prev {}
 	.pp-next {}
 	.pp-first {}
 	.pp-last {}
 	.pp-current {}
+	.pp-current a {
+		color: #fff;
+		border-color: #242424;
+		background: #242424;
+	}
