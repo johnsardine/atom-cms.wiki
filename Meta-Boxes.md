@@ -37,6 +37,21 @@
 	    		'desc'  => 'Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.'
 	    	),
 	    	//field
+	    	
+		    //field
+		    array(
+		    	'key'  => 'multiple_products',
+		    	'label'  => __('Products'),
+		    	'type'  => 'select',
+		    	'attributes' => array(
+		    		'multiple' => 'true'
+		    	),
+		    	'default' => '',
+		    	'options' => item_array(array(
+		    		'item_type' => 'product'
+		    	)),
+		    ),
+		    //field
 
 	    )
 	);
