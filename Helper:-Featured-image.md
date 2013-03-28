@@ -1,0 +1,1 @@
+has_featured_image(:item_id);
