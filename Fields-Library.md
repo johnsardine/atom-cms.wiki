@@ -1,6 +1,8 @@
-
 ## Register
 
+	$this->fields->register(':fields-id', ':fields (array)', ':options (array)');
+
+### Example	
 	$this->fields->register(':fields-id',
 	array(
 	    array(    	
