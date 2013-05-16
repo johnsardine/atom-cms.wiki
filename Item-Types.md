@@ -32,3 +32,12 @@
 ## Check item support
 
 	item_supports($feature, $item_type)
+
+
+## Ignore and maintain parent
+
+Usefull for item types that are comments, where an item paren t is set upon commenting and shuld be maintained when updating
+
+		'options' => array(
+			'ignore_parent' => true
+		)
