@@ -15,7 +15,8 @@
 		'supports'   => array('editor', 'item-manager', 'meta', 'ordering'),
 		'options' => array(
 			'item_type' => 'attachment'
-		)
+		),
+		'public' => false // prevents this item type from being called on the front
 	);
 	add_item_type('gallery', $item_options);
 
