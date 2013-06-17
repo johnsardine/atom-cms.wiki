@@ -1,7 +1,5 @@
 ## Options
 
-Option::init();
-
 **Get**
 
 `Option::get(:key, :default, :lang);`
