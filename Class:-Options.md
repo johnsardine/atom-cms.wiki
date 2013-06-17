@@ -1,22 +1,32 @@
-## Get value
+## Options
 
-`$this->options->get(:key, :default, :lang)`
+Option::init();
 
-- `:key` - Option id key
-- `:default` (optional) - Accepts string, integer, bool and array. If the option is not set in the DB, this value will be used
-- `lang` - optional, if the option belongs to a language, it will e fetched based on the current language or in the passed argument
+**Get**
 
-`$this->options->get('site_name')`
+`Option::get(:key, :default, :lang);`
 
-## Set value
-	
-- `:key` - Option id key
-- `:value` - Accepts string, integer, bool and array
-- `:lang` - optional, if empty, will be a global option, if set, will be a lang specific option
+- `:key` - The option key
+- `:default` (*optional*) Provides a default value in case the option is not defined
+- `:lang` (*optional*) Return the option from the selected language. If no language is provided and the option exists in multiple languages, the option of the current language will be returned.
 
-`$this->options->update(:key, :value, :lang)`
+**Set**
 
-## Add an option
+`Option::set(:key, :value, :lang)`
+
+- `:key` - The option key
+- `:value` (*string*|*array*) The value to be stored
+- `:lang` (*optional*) Sets the option language
+
+**Update**
+
+`Option::update(:key, :value, :lang)`
+
+- `:key` - The option key
+- `:value` (*string*|*array*) The value to be stored
+- `:lang` (*optional*) Updates the option from the selected language. If no language is provided and the option has multiple languages, it will update the one from the current language
+
+## Needs review - Add an option
 
 	$options->add_option(array(
 		'key' => 'text',
