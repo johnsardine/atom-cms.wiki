@@ -1,3 +1,19 @@
+	$get_events = DB::table('items')->where(array(
+		'item_type_not' => 'attachment',
+		'item_status' => 'published',
+	))->orderBy('event_start', 'desc');
+	// $result = $get_events->get();
+	// $result = $get_events->paginate(10); // 10 per page
+	
+	foreach ($result as $row) {
+		// echo $row->id; // use as object or as array
+		// echo $row['id'];
+	}
+	
+	// echo $result->pagination(); // Show pagination
+
+## Old Methods
+
 Acessed within controller via `$this->db->(method)` or everywhere via `atom()->db->(method)`
 
 ### Available methods
