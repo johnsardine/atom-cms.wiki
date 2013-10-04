@@ -1,10 +1,18 @@
 ## Registering a taxonomy
 
-	new Taxonomy('demo', :options);
+	new Taxonomy(:taxonomy_key, array(
+		'label' => :label_singular,
+		'label_plural' => :label_plural,
+		'associated_to' => array(:item_type)
+	));
 	
 or
 	
-	Taxonomy::register('demo', :options)
+	Taxonomy::register(:taxonomy_key, array(
+		'label' => :label_singular,
+		'label_plural' => :label_plural,
+		'associated_to' => array(:item_type)
+	));
 	
 ## Accessing a previously registered taxonomy
 
