@@ -47,11 +47,11 @@ or
 
 ## Get all terms from taxonomy
 
-	Taxonomy::get(:terms)->allTerms();
+	Taxonomy::get(:taxonomy)->allTerms();
 
 ## Get used terms from taxonomy
 
-	Taxonomy::get(:terms)->terms();
+	Taxonomy::get(:taxonomy)->terms();
 
 ## Get taxonomies associated to :item_type
 
