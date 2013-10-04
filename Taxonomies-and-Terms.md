@@ -1,0 +1,97 @@
+## Registering a taxonomy
+
+	new Taxonomy('demo', :options);
+	
+or
+	
+	Taxonomy::register('demo', :options)
+	
+## Accessing a previously registered taxonomy
+
+	$taxonomy = Taxonomy::get('demo')
+
+Will return a `Taxonomy()` object
+
+If no taxonomy exists, will return `null`
+
+## Checking if a taxonomy exists
+
+	Taxonomy::exists('demo')
+	
+## Adding a term to a taxonomy
+
+	$term = new Term();
+	$term->label = 'On the fly';
+
+	$taxonomy->addTerm($term);
+
+## Accessing the terms of a taxonomy
+
+	Terms::from('category');
+
+## Updating a term
+
+	Terms::from('category')['other']->label = 'Bam, changed yeah';
+	Terms::from('category')['other']->save();
+	
+## Add Child Term
+
+	$term_rnb = new Term();
+	$term_rnb->label = 'R&B';
+	$term_rnb->childOf(Term::get('music'));
+
+or	
+
+	$term_music = Term::get('music');
+	$term_music->addChild(new Term(array( 'label' => 'R&B' )));
+
+## Get all terms from taxonomy
+
+	Taxonomy::get(:terms)->allTerms();
+
+## Get used terms from taxonomy
+
+	Taxonomy::get(:terms)->terms();
+
+## Get taxonomies associated to :item_type
+
+	Taxonomy::associatedTo(:item_type)
+	returns array
+
+## Get taxonomies associated to an item
+
+	Item::get(1)->taxonomies();
+	
+## Get terms associated to an item
+
+	Item::get(1)->allTerms();
+	
+## Get terms associated to an item taxonomy
+
+	Item::get(1)->taxonomyTerms(Taxonomy::get('category'));
+	Item::get(1)->taxonomyTerms('category');
+	
+## Get items associated to a term
+
+	Item::fromTerm(Term::get(:term))->get()
+	Item::publishedFromTerm(Term::get(:term))->get()
+	
+## Get taxonomies inside loop if items (sample)
+
+	$items = Item::published()->where('item_type', :item_type)->paginate(10);
+	foreach ($items as $row) {
+		echo sprintf('<h1>%s</h1>', $row->item_title);
+	
+		foreach ($row->taxonomies() as $taxonomy) {
+	
+			$terms = $row->taxonomyTerms($taxonomy);
+			if (count($terms)) {
+				echo sprintf('<strong>%s</strong>', $taxonomy->label);
+				echo '<ul>';
+				foreach ( $terms as $term ) {
+					echo sprintf('￼<li>%s</li>', $term->label);
+				}
+				echo '</ul>';
+			}
+		}
+	}
