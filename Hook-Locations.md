@@ -1,2 +1,4 @@
 - `atom_dashboard` - Dashboard hook
 - `edit_user_footer` - Footer of edit user screen
+- `user_before_save` - Before saving an user (args: user_id, user, data)
+- `user_after_save` - After saving an user (args: old_user, user)
