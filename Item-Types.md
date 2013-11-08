@@ -20,6 +20,16 @@
 	);
 	add_item_type('gallery', $item_options);
 
+## Blog with custom menu label representing the group
+
+	$item_options = array(
+	    'label_singular' => __('Article'),
+	    'label_plural'  => __('Articles'),
+	    'menu_label' => __('Blog'),
+	    'supports' => array('editor', 'meta', 'slug', 'options'),
+	);
+	add_item_type('article', $item_options);
+
 ## Add Support For
 
 * `editor`
