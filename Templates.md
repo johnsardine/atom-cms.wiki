@@ -4,4 +4,5 @@ If you want to give it a nicer name in the select element, insert this on the to
 
 	/*
 	Template Name: Name
+	Apply To: page, article
 	*/
