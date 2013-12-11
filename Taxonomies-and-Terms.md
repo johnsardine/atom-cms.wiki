@@ -103,3 +103,7 @@ or
 			}
 		}
 	}
+	
+## Get all taxonomies
+
+	Taxonomy::all();
