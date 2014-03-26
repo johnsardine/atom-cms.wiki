@@ -1,3 +1,14 @@
+## to-do
+
+- Ao criar um termo na taxonomia X, se a label/slug ja existe, nao adiciona novo, nao queremos cá termos duplicados
+- Se o termo a ser adicionado a taxonomia X ja existe mas o pai deste novo termo é diferente do pai do que ja existe, deve permitir a mesma label e um novo slug tipo y-1 e adicionar como filho.
+
+- Criar funcao no Item() para associar multiplos dando hipotesse de limpar os existentes, tipo $item->assignMultipleTerms(array $terms = array(), bool $append = true)
+
+
+- Juntar meta aos atributos normais, ao fazer save, detectar os atributos de sistema e guardar os mesmos e os de meta
+
+
 ## Registering a taxonomy
 
 	new Taxonomy(:taxonomy_key, array(
