@@ -118,3 +118,43 @@ or
 ## Get all taxonomies
 
 	Taxonomy::all();
+	
+## Get terms present in items from a certain query
+	
+$item_query must be an instance of a query.
+
+It will grab the items present in the query and return a query with the terms present in the items.
+
+	$taxonomy->inItems( $item_query );	
+	
+	Examples:
+	
+	$colors = Taxonomy::get('color');
+	$colors_terms = $colors->inItems( $items );
+	$colors_terms = $colors_terms->get();
+	
+
+## Grab a query and filter it by certain terms
+
+Accepts an array of term objects or slugs.
+
+Will add to a query, the necessary code to filter by the chosen terms.
+
+	$item_query->fromTerms( $terms )
+	
+	Examples:
+	
+	$query_filters = array (
+		'clothing',
+		'spandex',
+		array (
+			'black',
+			'blue',
+			'white',
+		),
+	);
+	
+	// This will find the items that have a term called clothing, another one called spandex and another one either black, blue or white
+	
+	$items->fromTerms($query_filters);
+	
