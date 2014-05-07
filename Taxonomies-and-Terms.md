@@ -25,6 +25,14 @@ or
 		'associated_to' => array(:item_type)
 	));
 	
+### Available parameters
+
+- `label` - (string) - The label of the taxonomy (single). eg. Category
+- `label_plural` - (string) - The label of the taxonomy (plural). eg. Categories
+- `associated_to` - (array) - an array of item types to which the taxonomy will be associated to. eg. `array('article')`.
+- `main_of` - (array) - an array of item types to which the taxonomy will be considered the main taxonomy. eg. `array('article')`. This is important for the use of taxonomy/terms in the  permalink of an item.
+- `slug`- (array/string) - a string that indicates how the taxonomy should be represented in an url. If a string is provided, it will be used for all languages, for example, /category/wood/. If an array is provided, it must contain as a key, the language, and as a value, the string, for example `array( 'en' => 'category', 'pt' => 'categoria' )`.
+	
 ## Accessing a previously registered taxonomy
 
 	$taxonomy = Taxonomy::get('demo')
