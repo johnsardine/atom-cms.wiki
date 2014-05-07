@@ -87,8 +87,8 @@ or
 	
 ## Get terms associated to an item taxonomy
 
-	Item::get(1)->taxonomyTerms(Taxonomy::get('category'));
-	Item::get(1)->taxonomyTerms('category');
+	Item::get(1)->taxonomyTerms(Taxonomy::get('category'))->get();
+	Item::get(1)->taxonomyTerms('category')->get();
 	
 ## Get items associated to a term
 
