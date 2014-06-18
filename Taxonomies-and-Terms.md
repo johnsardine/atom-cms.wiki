@@ -32,6 +32,7 @@ or
 - `associated_to` - (array) - an array of item types to which the taxonomy will be associated to. eg. `array('article')`.
 - `main_of` - (array) - an array of item types to which the taxonomy will be considered the main taxonomy. eg. `array('article')`. This is important for the use of taxonomy/terms in the  permalink of an item.
 - `slug`- (array/string) - a string that indicates how the taxonomy should be represented in an url. If a string is provided, it will be used for all languages, for example, /category/wood/. If an array is provided, it must contain as a key, the language, and as a value, the string, for example `array( 'en' => 'category', 'pt' => 'categoria' )`.
+- `type` - (string) - default: taxonomy - Specifyes a sub type for the taxonomy, for example, a shop product attribute could have a type of product-attribute and could be separated in terms of interface
 	
 ## Accessing a previously registered taxonomy
 
@@ -127,6 +128,10 @@ or
 
 	Taxonomy::all();
 	
+## Get main taxonomy of item type
+
+	Taxonomy::mainOf(:item_type)
+	
 ## Get terms present in items from a certain query
 	
 $item_query must be an instance of a query.
@@ -140,7 +145,30 @@ It will grab the items present in the query and return a query with the terms pr
 	$colors = Taxonomy::get('color');
 	$colors_terms = $colors->inItems( $items );
 	$colors_terms = $colors_terms->get();
+
+## Associate an item to a term
+
+	$item->assignTerm($term);
 	
+or
+	
+	$term->assignTo($item);
+	
+## Disassociate an item from a term
+
+	$item->unassignTerm($term);
+	
+or
+	
+	$term->unassignFrom($item);
+
+## Disassociate an item from all terms
+
+	$item->unassignAllTerms();
+	
+## Disassociate an item from all terms from a specific taxonomy
+
+	$item->unassignAllTermsFrom(Taxonomy $taxonomy);
 
 ## Grab a query and filter it by certain terms
 
