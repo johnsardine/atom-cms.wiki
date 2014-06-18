@@ -44,7 +44,7 @@
 	);
 
 
-## Breadscrumbs
+## Breadcrumbs
 
 	breadcrumbs(array(
 		'id' => $item->id,
@@ -52,3 +52,16 @@
 		'separator' => ' > ',
 		'label_limit' => null,
 	));
+	
+New method, allows breadcrumbs to terms
+
+	$breadcrumbs = new Breadcrumbs(
+		( !empty($query_term) ) ? $query_term : $item,
+		array(
+			'class' => 'breadcrumb',
+			'item_type' => ',
+			'separator' => ' <span class="breadcrumb-separator">></span> ',
+		)
+	);
+	
+	echo $breadcrumbs;
