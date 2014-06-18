@@ -40,6 +40,11 @@
 * `template`
 * `ordering`
 
+Menu specific (just for reference)
+
+* `menus_interface`
+
+
 ## Check item support
 
 	item_supports($feature, $item_type)
@@ -52,3 +57,45 @@ Usefull for item types that are comments, where an item paren t is set upon comm
 		'options' => array(
 			'ignore_parent' => true
 		)
+
+## New class (needs organization, just for reference for now)
+
+### Register
+
+	ItemType::register($item_type, $options);
+	
+### Get
+
+	$product_item_type = ItemType::get('product')
+
+### Feature support
+
+#### Add
+
+	$product_item_type->addSupportFor('editor')
+	
+	or add multiple
+	
+	$product_item_type->addSupportFor(array('title', 'editor'))
+	
+#### Remove
+
+	$product_item_type->removeSupportFor('editor')
+	
+	or remove multiple
+	
+	$product_item_type->removeSupportFor(array('title', 'editor'))
+
+#### Check
+
+	$product_item_type->supports('editor')
+	
+	or if has a combination of multiple
+	
+	$product_item_type->supports(array('title', 'editor'))
+	
+	This will tell if the item type supports title and editor
+	
+#### Get all supported features
+
+	$product_item_type->supports()
