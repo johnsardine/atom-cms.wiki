@@ -76,3 +76,12 @@ Normally this would return the `Label` object, but since we are outputting the v
 This will then output the value belonging to that key based on the current language.
 
 
+## Specify default labels
+
+	Label::createByDefault(new Label(array(
+		'key' => 'copyright',
+		'description' => '%1$s = Home Url <br>%2$s = Site name.',
+		'ui_type' => 'editor',
+	)));
+	
+This will create the specified label upon project creation, once it is in the database, the db version will be used
