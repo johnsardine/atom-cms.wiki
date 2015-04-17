@@ -54,94 +54,113 @@
 
 
 
-				//field
-				array(
-					'key'  => 'first_field',
-					'label'  => 'My First Field',
-					'type'  => 'text',
-					'default' => '',
-					'desc'  => 'Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.'
-				),
-				//field
+	//field
+	array(
+		'key'  => 'first_field',
+		'label'  => 'My First Field',
+		'type'  => 'text',
+		'default' => '',
+		'desc'  => 'Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.'
+	),
+	//field
 
-				//field
-				array(
-					'key'  => 'large_text',
-					'label'  => 'My Large Field',
-					'type'  => 'largetext',
-					'default' => '',
-					'desc'  => 'Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.'
-				),
-				//field
+	//field
+	array(
+		'key'  => 'large_text',
+		'label'  => 'My Large Field',
+		'type'  => 'largetext',
+		'default' => '',
+		'desc'  => 'Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.'
+	),
+	//field
 
-				//field
-				array(
-					'key'  => 'second_field',
-					'label'  => 'My Second Field',
-					'type'  => 'textarea',
-					'default' => '',
-					'desc'  => 'Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.'
-				),
-				//field
+	//field
+	array(
+		'key'  => 'second_field',
+		'label'  => 'My Second Field',
+		'type'  => 'textarea',
+		'default' => '',
+		'desc'  => 'Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.'
+	),
+	//field
 
-				//field
-				array(
-					'key'  => 'radios',
-					'label'  => 'Radios',
-					'type'  => 'radio',
-					'default' => '',
-					'desc'  => 'Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.',
-					'options' => array(
-						'opt_1' => 'Option One',
-						'opt_2' => 'Option Two',
-					)
-				),
-				//field
+	//field
+	array(
+		'key'  => 'radios',
+		'label'  => 'Radios',
+		'type'  => 'radio',
+		'default' => '',
+		'desc'  => 'Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.',
+		'options' => array(
+			'opt_1' => 'Option One',
+			'opt_2' => 'Option Two',
+		)
+	),
+	//field
 
-				//field
-				array(
-					'key'  => 'select_element',
-					'label'  => 'Select Stuff',
-					'type'  => 'select',
-					'default' => '',
-					'desc'  => 'Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.',
-					'options' => array(
-						'select_1' => 'Option One',
-						'select_2' => 'Option Two',
-					)
-				),
-				//field
+	//field
+	array(
+		'key'  => 'select_element',
+		'label'  => 'Select Stuff',
+		'type'  => 'select',
+		'default' => '',
+		'desc'  => 'Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.',
+		'options' => array(
+			'select_1' => 'Option One',
+			'select_2' => 'Option Two',
+		)
+	),
+	//field
 
-				//field
-				array(
-					'key'  => 'tastes',
-					'label'  => 'Gosta De',
-					'type'  => 'check',
-					'default' => '',
-					'desc'  => 'Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.',
-					'options' => array(
-						'ck_1' => 'Cenouras',
-						'ck_2' => 'Alface',
-						'ck_3' => 'Sopa',
-					)
-				),
-				//field
+	//field
+	array(
+		'key'  => 'tastes',
+		'label'  => 'Gosta De',
+		'type'  => 'check',
+		'default' => '',
+		'desc'  => 'Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.',
+		'options' => array(
+			'ck_1' => 'Cenouras',
+			'ck_2' => 'Alface',
+			'ck_3' => 'Sopa',
+		)
+	),
+	//field
 
-				//field
-				array(
-					'key'  => 'color',
-					'label'  => 'Select Color',
-					'type'  => 'color',
-					'default' => '',
-					'desc'  => 'Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.',
-				),
-				//field
+	//field
+	array(
+		'key'  => 'color',
+		'label'  => 'Select Color',
+		'type'  => 'color',
+		'default' => '',
+		'desc'  => 'Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.',
+	),
+	//field
 
-				//field
-				array(
-					'key'  => 'featured_image',
-					'label'  => 'Cover Image',
-					'type'  => 'image',
-					'default' => ''
-				),
-				//field
+	//field
+	array(
+		'key'  => 'featured_image',
+		'label'  => 'Cover Image',
+		'type'  => 'image',
+		'default' => ''
+	),
+	//field
+	
+---
+	
+### Modify general options
+	
+	// Modify General Options
+	add_action('admin_init', function() {
+	
+		$general_options = &core()->option_pages['general'];
+		$general_fields = &$general_options['fields'];
+	
+		$general_fields[] = array(
+			'key'  => 'telefone_footer',
+			'label'  => __('Telefone - zona Footer'),
+			'type'  => 'text',
+			'desc' => ''
+		);
+	
+	});
